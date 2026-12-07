@@ -10,10 +10,10 @@ interface ResumeModalProps {
 export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
   const resumeData = {
     name: "Tharun M R",
-    title: "Computer Science Student & Web Developer",
+    title: "Computer Science Student & Python Fullstack Developer",
     email: "tharunmr007@gmail.com",
     phone: "+91 8015758735",
-    location: "Tiruchengode, Tamil Nadu, India",
+    location: "Tamil Nadu, India",
     summary:
       "Passionate Computer Science student with strong foundation in web development, programming, and problem-solving. Experienced in modern web technologies and committed to continuous learning.",
 

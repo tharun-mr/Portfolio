@@ -115,7 +115,7 @@ const [formData, setFormData] = useState({
                 </div>
                 <div>
                   <h4 className="font-semibold text-gray-800 dark:text-white">Location</h4>
-                  <p className="text-gray-600 dark:text-gray-300">Tiruchengode, Tamil Nadu, India</p>
+                  <p className="text-gray-600 dark:text-gray-300">Bengaluru, Karnataka, India</p>
                 </div>
               </div>
             </div>

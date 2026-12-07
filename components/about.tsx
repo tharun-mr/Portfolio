@@ -32,8 +32,9 @@ export default function About() {
             About <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Me</span>
           </h2>
           <p className="text-lg lg:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            I'm a passionate Computer Science student and web developer who loves creating digital experiences that make
-            a difference. Currently pursuing my B.E in Computer Science Engineering while building real-world projects.
+            I'm a Computer Science graduate and aspiring Python Full Stack Developer passionate about building modern web applications 
+            and solving real-world problems. I enjoy working with Python, React.js, Node.js, and databases to create efficient, 
+            responsive, and user-friendly digital experiences.
           </p>
         </div>
 
@@ -42,8 +43,9 @@ export default function About() {
             <div className="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-lg border border-gray-200 dark:border-gray-700">
               <h3 className="text-2xl font-bold mb-4 text-gray-800 dark:text-white">My Journey</h3>
               <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
-                I started my journey in web development with a curiosity about how websites work. What began as simple
-                HTML pages has evolved into a passion for creating full-stack applications using modern technologies.
+              My journey started with curiosity about how websites work and evolved into a passion for building full-stack applications.
+              As a Computer Science graduate, I've explored modern technologies, built real-world projects, and gained hands-on 
+              development experience. I'm always eager to learn, solve problems, and turn creative ideas into impactful digital solutions.
               </p>
               <p className="text-gray-600 dark:text-gray-300 leading-relaxed">
                 Currently, I'm enhancing my problem-solving skills by learning data structures and algorithms while

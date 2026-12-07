@@ -34,7 +34,7 @@ export default function Footer() {
               <span className="font-bold text-xl text-white">Tharun M R</span>
             </div>
             <p className="text-gray-300 leading-relaxed mb-6 text-sm lg:text-base">
-              Computer Science student and web developer passionate about creating amazing digital experiences and
+              Computer Science student and Python Full Stack Developer passionate about creating amazing digital experiences and
               solving real-world problems through technology.
             </p>
             <div className="flex gap-4">
@@ -124,7 +124,7 @@ export default function Footer() {
                 <MapPin className="h-5 w-5 text-purple-400 mt-1 flex-shrink-0" />
                 <div>
                   <p className="text-gray-300 text-xs lg:text-sm font-medium">Location</p>
-                  <p className="text-white text-sm lg:text-base">Tiruchengode, Tamil Nadu, India</p>
+                  <p className="text-white text-sm lg:text-base">Bengaluru, Karnataka, India</p>
                 </div>
               </div>
             </div>

@@ -12,8 +12,8 @@ export default function Hero() {
 
   const codeSnippet = `const developer = {
   name: "Tharun M R",
-  role: "Web Developer",
-  skills: ["JavaScript", "Python", "React.js", "TypeScript"],
+  role: "Python Full Stack Developer",
+  skills: ["Python", "JavaScript", "React.js", "TypeScript"],
   passion: "Building amazing web experiences",
   status: "Available for opportunities"
 };
@@ -60,7 +60,7 @@ console.log(developer.passion);`
             <div className="space-y-6 lg:space-y-8 text-center lg:text-left order-2 lg:order-1">
               <div className="space-y-4">
                 <div className="inline-block px-4 py-2 bg-blue-100 dark:bg-blue-900/30 text-blue-800 dark:text-blue-300 rounded-full text-sm font-medium">
-                  👋 Hello, I'm a Web Developer and Designer
+                  👋 Hello, I'm a Python Full Stack Developer and Designer
                 </div>
 
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight">
@@ -70,7 +70,7 @@ console.log(developer.passion);`
                 </h1>
 
                 <p className="text-lg sm:text-xl lg:text-2xl text-gray-600 dark:text-gray-300 font-light">
-                  Computer Science Student & Web Developer
+                  Computer Science Student & Python Full Stack Developer
                 </p>
 
                 <p className="text-base lg:text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
